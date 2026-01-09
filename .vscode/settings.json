@@ -1,0 +1,4 @@
+{ 
+  "vitest.nodeExecutable": "/Users/ib/.deno/bin/deno",
+  "vitest.nodeExecArgs": ["run", "-A", "--unstable-detect-cjs"]
+}
